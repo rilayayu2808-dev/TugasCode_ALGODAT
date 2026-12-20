@@ -1,4 +1,5 @@
-
+git clone https://github.com/rilayayu2808-dev/TugasCode_ALGODAT.git
+cd TugasCode_ALGODAT/tugasAlgodat
 # 📚 Algoritma dan Struktur Data (Java)
 Repository ini berisi kumpulan kode Java untuk mata kuliah **Algoritma dan Struktur Data**.
 Isinya dibuat sederhana supaya mudah dibaca dan dipelajari, mencakup:
